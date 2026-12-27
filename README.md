@@ -6,7 +6,9 @@ How to run:
 cd q1- encapsulation
 javac *.java
 java WalletTest
+
 Output:
+```
 Valid deposit (true): true
 Deposit of -50 (false): false
 Wrong PIN (false): false
@@ -27,6 +29,7 @@ Ama's transactions (5): 5
 Kofi's transactions (1): 1
 Ama Mensah (024**567): GHS 7190.00
 Kofi Boateng (020***\*543): GHS 300.00
+```
 
 
 
@@ -43,7 +46,14 @@ If balance were public anyone could change the balance without being asked for t
 
 
 Question2
+How to run:
+cd q2- inheritance
+javac \*.java
+java VehicleTest
+
+
 Output:
+```
 Reg: GT-2045-23 | Capacity: 15 | Route: Madina - Circle
 Fare for 20 km: GHS 21.00
 Reg: GR-1111-24 | Capacity: 4 | A/C: Yes
@@ -52,6 +62,7 @@ Reg: AS-3322-22 | Capacity: 45 | Company: STC
 Fare for 20 km: GHS 80.00
 Reg: GW-7788-24 | Capacity: 30 | Company: VIP | Wi-Fi: Yes
 Fare for 20 km: GHS 165.00
+```
 Taxi.java:24: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
 public String getRegistrationNumber() {
 overridden method is final
@@ -74,4 +85,28 @@ Class hierarchy
        └── VipBus
   ```
 
+Question3
+    cd q3-polymorphism
+    javac *.java
+    java PayrollTest
 
+Output:
+```
+S001 | Akua Owusu | Salaried | GHS 4000.00
+H002 | Yaw Asante | Hourly | GHS 3500.00
+C003 | Efua Arthur | Commission | GHS 3500.00
+I004 | Kojo Addo | Intern | GHS 1200.00
+Total payroll: GHS 12200.00
+Default bonus (10%): GHS 400.00
+Custom bonus (15%): GHS 600.00
+Akua Owusu is on a fixed amount
+Yaw Asante worked 170.0 hours
+Efua Arthur sold GHS 30000.00
+Kojo Addo is on a fixed amount
+```
+Compilation-time polymorphism is shown in Payroll, where the two calculateBonus methods, which have the same name but different parameters
+
+Run-time polymorphism is shown by the subclasses overriding calculatePay() and getRole()
+
+Why each employee prints the correct role
+Each employee prints the correct role because java calls getRole() based on the actual object and not the Employee[] array holding it.
