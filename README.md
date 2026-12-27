@@ -86,6 +86,7 @@ Class hierarchy
   ```
 
 Question3
+How to run:
     cd q3-polymorphism
     javac *.java
     java PayrollTest
@@ -110,3 +111,29 @@ Run-time polymorphism is shown by the subclasses overriding calculatePay() and g
 
 Why each employee prints the correct role
 Each employee prints the correct role because java calls getRole() based on the actual object and not the Employee[] array holding it.
+
+
+Question4
+Output:
+SMS to 0241234567: Lectures resume on Monday. (cost GHS 0.05)
+Email to ama@st.ug.edu.gh: Your results are ready. (cost GHS 0.00)
+Push to tok_abc12345: The library closes at 8pm. (cost GHS 0.00)
+FAILED: invalid SMS recipient: 12345
+SMS to 0209876543: Reminder. Reminder. Reminder. ... (cost GHS 0.10)
+Total cost: GHS 0.15
+SMS to 0241234567 scheduled for 2027-01-10 09:00
+Email to ama@st.ug.edu.gh scheduled for 2027-01-10 09:00
+SMS to 0209876543 scheduled for 2027-01-10 09:00
+NotificationTest.java:4: error: Notification is abstract; cannot be instantiated
+                Notification n = new Notification("a", "b");
+                                 ^
+1 error
+
+Explanation:
+This error happens because an abstract class is incomplete. This is because some of its methods have no code, so you cannot create an object from it.
+
+Why Notification is an abstract class while Schedulable is an interface.
+Notification is an abstract class because all the channels are types of notification and holds shared things such as the recipient, the message and send() which every channel needs while Schedulable is an interface because it only describes something a class can do.
+
+AI Statement: I used claude (AI) to explain the code and corrected errors.
+
