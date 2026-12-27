@@ -114,7 +114,12 @@ Each employee prints the correct role because java calls getRole() based on the 
 
 
 Question4
+How to run:
+    cd q4-abstraction
+    javac *.java
+    java NotificationTest
 Output:
+```
 SMS to 0241234567: Lectures resume on Monday. (cost GHS 0.05)
 Email to ama@st.ug.edu.gh: Your results are ready. (cost GHS 0.00)
 Push to tok_abc12345: The library closes at 8pm. (cost GHS 0.00)
@@ -128,6 +133,7 @@ NotificationTest.java:4: error: Notification is abstract; cannot be instantiated
                 Notification n = new Notification("a", "b");
                                  ^
 1 error
+```
 
 Explanation:
 This error happens because an abstract class is incomplete. This is because some of its methods have no code, so you cannot create an object from it.
